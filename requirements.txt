@@ -1,0 +1,48 @@
+# ============================================================
+# Text Mining Project — dependencies
+# Grouped by workflow section. Versions intentionally unpinned;
+# after install, freeze with:  pip freeze > requirements.lock.txt
+# ============================================================
+
+# --- Core data / EDA (§0, §1) ---
+numpy
+pandas
+matplotlib
+seaborn
+wordcloud
+tqdm
+
+# --- Preprocessing (§3) ---
+nltk
+
+# --- Feature engineering: BoW/TF-IDF + classic ML (§4A, §5A) ---
+scikit-learn
+xgboost            # extra classifier
+
+# --- Word embeddings: Word2Vec / GloVe (§4B) ---
+gensim
+
+# --- Deep learning backends ---
+torch              # transformers + Lab 2 skip-gram
+tensorflow         # Lab 3 LSTM
+
+# --- Transformer encoders: extract + fine-tune (§4C, §5B) ---
+transformers
+datasets
+accelerate         # needed by HF Trainer (fine-tuning)
+sentencepiece      # tokenizer dependency for some checkpoints
+
+# --- Generative AI / RAG / agent (Lab 5 + Extra Challenge 2) ---
+langchain
+langchain-community
+langchain-huggingface
+langchain-openai
+langchain-text-splitters
+langchain-classic
+chromadb
+pypdf
+bert-score         # RAG evaluation (Lab 5b)
+
+# --- Jupyter kernel ---
+ipykernel
+jupyterlab

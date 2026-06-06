@@ -1,0 +1,75 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ─── Virtual environments ─────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ─── Jupyter ──────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ─── Data (do not version raw or processed datasets) ──────
+data/
+datasets/
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.parquet
+*.xlsx
+
+# ─── Models & weights (too large for GitHub) ──────────────
+models/
+models_final/
+checkpoints/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.h5
+*.onnx
+
+# ─── HuggingFace / transformers cache ─────────────────────
+.cache/
+hf_cache/
+transformers_cache/
+
+# ─── Vector stores (Chroma, FAISS, etc.) ──────────────────
+chroma_db/
+.chroma/
+*.faiss
+*.index
+*.sqlite3
+
+# ─── Generated outputs (regenerable) ──────────────────────
+results/
+results_final/
+logs/
+*.log
+runs/
+wandb/
+outputs/
+
+# ─── Secrets & API keys (NEVER commit these) ──────────────
+.env
+.env.*
+*.key
+secrets.*
+
+# ─── OS / editor ──────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+*.pdf
