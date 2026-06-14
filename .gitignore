@@ -72,4 +72,13 @@ secrets.*
 .vscode/
 *.swp
 Thumbs.db
+
+# ─── Documents ────────────────────────────────────────────
+# Ignore PDFs in general, but keep the written report.
 *.pdf
+!report.pdf
+# Editable report source (the committed PDF is the canonical version)
+*.docx
+
+# ─── Misc ─────────────────────────────────────────────────
+_wtest2.txt
